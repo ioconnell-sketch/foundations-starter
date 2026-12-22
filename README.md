@@ -34,7 +34,7 @@ python3 solutions/OConnell_HW_solution.py
 python3 solutions/survive_solution.py
 ```
 
-The homework starter prints which tasks still need work. The solution passes every task and plays the game until it prints that you win.
+The homework starter prints `Not yet! Check your four functions and try again.` until the four functions are written. The solution plays the game until it prints `You win!! Game over...`. The activity file fails two tests until the bug is fixed, and the activity solution prints `You survived until dawn!`.
 
 ## Where everything is
 
@@ -42,9 +42,8 @@ The homework starter prints which tasks still need work. The solution passes eve
 |---|---|---|
 | homework | `HW_instructions.md` | Student instructions and learning outcomes |
 | homework | `OConnell_HW.py` | Starter code for students |
-| activity | `activity_student.md` | Student handout |
-| activity | `survive.py` | Starter code for the activity |
-| activity | `instructor_guide.md` | Learning goals, materials, steps, and what to look for |
+| activity | `survive.py` | Student file for the activity (includes the step prompts) |
+| (main folder) | `ACTIVITY_GUIDE.md` | Instructor guide: learning goals, materials, steps, and what to look for |
 | solutions | `OConnell_HW_solution.py` | Example solution for the homework |
 | solutions | `survive_solution.py` | Example solution for the activity |
 
